@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html { scroll-behavior: smooth; }
+body { @apply bg-stone-50 text-stone-900 antialiased dark:bg-stone-950 dark:text-stone-100; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+/* Halka web pattern — red/blue theme ke saath */
+.web-pattern {
+  background-image:
+    radial-gradient(circle at 100% 0%, transparent 0 34px, rgba(255,255,255,.14) 35px, transparent 36px),
+    radial-gradient(circle at 100% 0%, transparent 0 64px, rgba(255,255,255,.11) 65px, transparent 66px),
+    radial-gradient(circle at 100% 0%, transparent 0 94px, rgba(255,255,255,.08) 95px, transparent 96px),
+    conic-gradient(from 180deg at 100% 0%, transparent 0deg, rgba(255,255,255,.10) 1deg, transparent 2deg, transparent 22deg, rgba(255,255,255,.10) 23deg, transparent 24deg, transparent 44deg, rgba(255,255,255,.10) 45deg, transparent 46deg, transparent 66deg, rgba(255,255,255,.10) 67deg, transparent 68deg, transparent 88deg, rgba(255,255,255,.10) 89deg, transparent 90deg);
+}
